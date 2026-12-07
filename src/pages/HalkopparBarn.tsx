@@ -279,7 +279,7 @@ const HalkopparBarn = () => {
                 <div className="overflow-hidden rounded-2xl shadow-[var(--shadow-card)]">
                   <div className="aspect-square w-full overflow-hidden bg-muted">
                     <img
-                      src="/halkoppar/20260929_141727.jpg"
+                      src="/halkoppar/skor-inlagg.jpg"
                       alt="Fotbollsskor på planen med ett hälkoppsinlägg i skon, vid Danderyd Arena"
                       className="h-full w-full object-cover object-[center_50%]"
                       fetchPriority="high"
@@ -348,7 +348,7 @@ const HalkopparBarn = () => {
             <figure className="min-w-0">
               <div className="aspect-[4/3] overflow-hidden rounded-2xl shadow-[var(--shadow-card)]">
                 <img
-                  src="/halkoppar/20260929_141824.jpg"
+                  src="/halkoppar/skor-halkopp.jpg"
                   alt="Fotbollsskor på planen med ett hälkoppsinlägg bredvid skorna, vid Danderyd Arena"
                   className="h-full w-full object-cover object-[center_28%]"
                   loading="lazy"
@@ -368,7 +368,7 @@ const HalkopparBarn = () => {
             </h2>
             <figure className="relative min-w-0 aspect-[4/3] overflow-hidden rounded-2xl shadow-[var(--shadow-card)] md:col-start-1 md:row-start-1 md:row-span-2 md:aspect-auto md:min-h-0">
               <img
-                src="/halkoppar/20260929_141723.jpg"
+                src="/halkoppar/skor-inlagg-i-skon.jpg"
                 alt="Fotbollsskor på planen med ett hälkoppsinlägg i skon, vid Danderyd Arena"
                 className="h-full w-full object-cover object-[center_42%] md:absolute md:inset-0"
                 loading="lazy"

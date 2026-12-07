@@ -216,7 +216,7 @@ const Om = () => {
       </section>
 
       <section className="bg-background py-10 md:py-14">
-        <div className="container px-4 sm:px-8 md:px-4">
+        <div className="container px-8 md:px-4">
           <div className="mx-auto max-w-5xl">
             <h2 className="mb-3 text-balance text-xl font-bold tracking-tight text-foreground md:mb-4 md:text-2xl">
               Företagsuppgifter

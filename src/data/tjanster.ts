@@ -110,7 +110,7 @@ export const services: ServiceContent[] = [
       "Fysioterapeutisk bedömning och, när det är lämpligt, individuellt anpassade hälkoppsinlägg för barn och vuxna med hälsmärta.",
     metaDescription:
       "Ont i hälen vid idrott eller i vardagen? Hos Caselo i Danderyd får du eller ditt barn en fysioterapeutisk bedömning och individuellt anpassade hälkoppsinlägg när det är lämpligt.",
-    image: "/halkoppar/20260929_141824.jpg",
+    image: "/halkoppar/skor-halkopp.jpg",
     imageAlt:
       "Fotbollsskor på planen med ett hälkoppsinlägg bredvid skorna, vid Danderyd Arena",
     accentClass: "bg-[hsl(210_48%_34%)]",
