@@ -129,7 +129,7 @@ const ForeningKlubb = () => {
                 mobileTitle="Stöd till föreningens medlemmar när de skadar sig"
               >
                 <p>
-                  Caselo är en idrottsmedicinsk mottagning i Danderyd och Mariefred.
+                  Caselo är en idrottsmedicinsk klinik med mottagning i Danderyd och Mariefred.
                   Här får era medlemmar hjälp med bedömning och rehab, och era
                   tränare en personlig kontakt och ett bollplank.
                 </p>

@@ -30,8 +30,8 @@ const ProcessSteps = ({ steps, compact = false }: ProcessStepsProps) => (
         <div
           className={
             compact
-              ? "flex min-w-0 flex-1 flex-col rounded-2xl border border-border/60 bg-card p-3 shadow-[var(--shadow-card)] sm:p-4"
-              : "flex min-w-0 flex-1 flex-col rounded-2xl border border-border/60 bg-card p-4 shadow-[var(--shadow-card)] sm:p-5"
+              ? "flex min-w-0 flex-1 flex-col rounded-2xl border border-secondary/50 bg-secondary/35 p-3 shadow-[var(--shadow-card)] sm:p-4"
+              : "flex min-w-0 flex-1 flex-col rounded-2xl border border-secondary/50 bg-secondary/35 p-4 shadow-[var(--shadow-card)] sm:p-5"
           }
         >
           <div className={compact ? "mb-2 flex items-center gap-2.5" : "mb-2.5 flex items-center gap-3"}>
