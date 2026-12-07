@@ -129,7 +129,7 @@ const ForeningKlubb = () => {
                 mobileTitle="Stöd till föreningens medlemmar när de skadar sig"
               >
                 <p>
-                  Caselo är en idrottsmedicinsk mottagning vid Danderyd Arena.
+                  Caselo är en idrottsmedicinsk mottagning i Danderyd och Mariefred.
                   Här får era medlemmar hjälp med bedömning och rehab, och era
                   tränare en personlig kontakt och ett bollplank.
                 </p>
@@ -185,7 +185,7 @@ const ForeningKlubb = () => {
               ))}
             </ul>
             <p className="mb-6 max-w-3xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              Mottagningen på Danderyd Arena ligger 25 meter från en fullstor
+              Mottagningen ligger nära fullstor
               fotbollsplan som möjliggör verklighetsnära rehab och testning inför
               återgång till träning och tävling, till exempel maxlöpningar och
               idrottsspecifika moment. Vid behov används ultraljud och stötvågsbehandling, och
@@ -265,7 +265,7 @@ const ForeningKlubb = () => {
               </p>
               <p className="text-pretty text-base leading-relaxed text-muted-foreground md:text-lg">
                 Det ger föreningen en kontakt som både förstår vårdvägen och
-                fotbollens krav – från bedömning och rehab till hur träningen
+                idrottens krav – från bedömning och rehab till hur träningen
                 kan anpassas när medlemmen är på väg tillbaka.
               </p>
             </div>

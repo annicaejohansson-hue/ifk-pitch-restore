@@ -159,7 +159,7 @@ const ForeningTranare = () => {
               tränare i IFK Stocksunds herrlag i Division 1.
             </p>
             <p className="mb-3 max-w-3xl text-base leading-relaxed text-muted-foreground md:text-lg">
-              Mottagningen ligger 25 meter från en fullstor fotbollsplan som
+              Mottagningen ligger nära fullstor fotbollsplan som
               möjliggör verklighetsnära rehab och testning inför återgång till
               träning och tävling, till exempel maxlöpningar och
               idrottsspecifika moment.
