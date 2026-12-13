@@ -9,6 +9,7 @@ type PageIntroProps = {
   mobileTitle?: string;
   children?: ReactNode;
   className?: string;
+  titleClassName?: string;
 };
 
 const PageIntro = ({
@@ -18,6 +19,7 @@ const PageIntro = ({
   mobileTitle,
   children,
   className,
+  titleClassName,
 }: PageIntroProps) => {
   const eyebrowClass =
     "mb-3 text-sm font-medium leading-none text-primary sm:text-base";
@@ -41,6 +43,7 @@ const PageIntro = ({
       <h1
         className={cn(
           "w-full max-w-full break-words text-3xl font-bold leading-snug tracking-tight text-foreground sm:text-4xl md:text-[2.75rem] md:leading-tight lg:text-5xl",
+          titleClassName,
           children ? "mb-4 md:mb-5" : "",
         )}
       >

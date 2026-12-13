@@ -55,7 +55,8 @@ const Forening = () => {
           <PageIntro
             className="mb-1 shrink-0 [&_p]:mb-2 min-[375px]:mb-3 min-[375px]:[&_p]:mb-3 sm:mb-4 md:mb-8"
             eyebrow="Föreningssamarbete"
-            title={"När medlemmar får ont eller skadar\u00a0sig"}
+            title={"När era medlemmar får ont eller skadar\u00a0sig"}
+            titleClassName="text-2xl min-[375px]:text-3xl"
           />
           <p className="mb-4 hidden max-w-3xl text-base leading-relaxed text-muted-foreground sm:mb-5 sm:block sm:text-lg md:mb-6 md:text-xl">
             Caselo hjälper föreningar och lag med bedömning, rehabilitering och
