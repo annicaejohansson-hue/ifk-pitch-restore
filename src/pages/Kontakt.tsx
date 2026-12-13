@@ -58,7 +58,7 @@ const Kontakt = () => {
             <PageIntro
               className="mb-8 md:mb-10"
               eyebrow="Kontakt"
-              title="Hör av dig"
+              title="Hör gärna av dig"
             >
               Här hittar du e-post, öppettider och karta för mottagningarna i
               Danderyd och Mariefred.{" "}
